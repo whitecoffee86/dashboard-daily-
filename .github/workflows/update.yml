@@ -1,10 +1,10 @@
 name: Update Dashboard Data
 
+# 지금 데이터는 구글 시트 Apps Script가 data/*.json을 직접 올려요.
+# 예전처럼 input.xlsx를 push할 때 자동 실행되면 오래된 엑셀로 daily.json을 덮어쓸 수 있어서
+# 자동 실행은 끄고 수동 버튼만 남겨 둠 (2026-12-15)
 on:
-  push:
-    paths:
-      - 'input.xlsx'   # 엑셀 파일 push 시 자동 실행
-  workflow_dispatch:          # 수동 실행 버튼도 제공
+  workflow_dispatch:          # 수동 실행 버튼
 
 jobs:
   update:
