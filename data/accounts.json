@@ -2,41 +2,41 @@
   "list": [
     {
       "name": "1번계좌",
-      "balance": 3370180
+      "balance": 3510540
     },
     {
       "name": "2번계좌",
-      "balance": 4485005
+      "balance": 4690770
     },
     {
       "name": "3번계좌",
-      "balance": 7046455
+      "balance": 7356570
     },
     {
       "name": "4번계좌",
-      "balance": 8810025
+      "balance": 9193380
     },
     {
       "name": "5번계좌",
-      "balance": 22710575
+      "balance": 23753220
     },
     {
       "name": "6번계좌",
-      "balance": 22955995
+      "balance": 23895390
     },
     {
       "name": "7번계좌",
-      "balance": 29500925
+      "balance": 30839670
     },
     {
       "name": "8번계좌",
-      "balance": 497040
+      "balance": 516360
     }
   ],
   "_baseInvested": 207659110,
   "_baseDate": "2026-07-23",
-  "_leverPrice": 51225,
-  "_kosdaqPrice": 4360,
+  "_leverPrice": 53670,
+  "_kosdaqPrice": 4530,
   "_quoteUrl": "https://script.google.com/macros/s/AKfycbw58A97RJ4GKqw9dKYA1aluqvz6UQjt6Off9z_i3O9AygUj0rwwOhUAMaa8yFqLRO7fKg/exec",
   "_budget": 250000000
 }
